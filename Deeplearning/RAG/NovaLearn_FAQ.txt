@@ -1,0 +1,60 @@
+NovaLearn Academy — Frequently Asked Questions Sample knowledge-base
+document for RAG practice.
+
+Q1. When is NovaLearn support available? Support is available Monday
+through Friday, from 9:00 AM to 5:00 PM Pakistan Standard Time (PKT).
+
+Q2. How do I enrol in a course? Create an account, open the course
+catalogue, select a course, and click Enrol. A confirmation email should
+arrive at your registered email address.
+
+Q3. My enrolment confirmation email did not arrive. What should I do?
+Wait up to 10 minutes, check your spam folder, and make sure your
+account email address is correct. If it still does not arrive, contact
+support.
+
+Q4. When does course access begin? Course access begins immediately
+after successful enrolment.
+
+Q5. Can I study at my own pace? Yes. Lessons are arranged in modules,
+and learners can study at their own pace and revisit completed lessons.
+
+Q6. I can see that a course is archived. Can I still access it? Existing
+learners retain access for 12 months after the course’s archive date.
+Archived courses do not accept new enrolments.
+
+Q7. Which file types can I upload for an assignment? Assignments accept
+PDF, DOCX, and ZIP files. The maximum file size is 25 MB.
+
+Q8. What should I do if my assignment upload fails? Check that the file
+is PDF, DOCX, or ZIP and is no larger than 25 MB. Refresh the page and
+try again. If the issue continues, contact support with the course name
+and a screenshot of the error.
+
+Q9. What is the passing score for a course certificate? Learners must
+complete all required lessons and score at least 70% on the final
+assessment. Optional practice quizzes do not count toward the final
+assessment score.
+
+Q10. Where can I download my certificate? Certificates are generated
+automatically after the completion requirements are met. Download the
+certificate from the learner dashboard.
+
+Q11. Can I request a refund? A learner may request a refund within 7
+calendar days of purchase if less than 20% of the course content has
+been completed.
+
+Q12. What information should a refund request contain? Include the
+account email, course name, purchase date, and reason for the request.
+Approved refunds go back to the original payment method. Processing
+typically takes 5–10 business days, depending on the payment provider.
+
+Q13. How can I change my account email? Contact support from the email
+address currently associated with the account. Support may ask you to
+verify your identity.
+
+Q14. Does NovaLearn offer phone support? No. In this sample scenario,
+NovaLearn provides support by email only: support@novalearn.example.
+
+Important: NovaLearn Academy and all policies in these files are
+fictional and are provided only for RAG development and testing.
